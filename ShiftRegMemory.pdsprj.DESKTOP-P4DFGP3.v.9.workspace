@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<WORKSPACE>
+ <FRAME activeWindow="0">
+  <PLACEMENT>01d9d0cb00030000fffffffffffffff8000005a00000035c00000000000000170000059d00000352000000000200000005a000000000000000170000059f0000035b</PLACEMENT>
+  <WINDOW module="ISIS" mode="00050a01" type="default" index="0"/>
+ </FRAME>
+ <MODULE name="ISIS">
+  <debugState VALUE="AAAA/wAAAAH9AAAAAQAAAAMAAAV7AAAA5PwBAAAAB/sAAABCAGQAbwBjAGsAOgA0ADoAMQA6AE0AZQBtAG8AcgB5ACAAQwBvAG4AdABlAG4AdABzACAALQAgAE0ARQBNAE8AUgBZAAAAABsAAAV7AAAAagD////7AAAAHABFAGQAaQB0AG8AcgAgAEMAbwBuAHMAbwBsAGUAAAAAAP////8AAABiAP////sAAABAAGQAbwBjAGsAOgA0ADIAOQA0ADkANgA3ADIAOQA1ADoAMAA6AFMAaQBtAHUAbABhAHQAaQBvAG4AIABMAG8AZwIAAAAKAAAAFQAAAyAAAADI+wAAADwAZABvAGMAawA6ADQAMgA5ADQAOQA2ADcAMgA5ADUAOgAxADoAVwBhAHQAYwBoACAAVwBpAG4AZABvAHcCAAAAHgAAACkAAAFeAAAAyPsAAAA8AGQAbwBjAGsAOgA0ADIAOQA0ADkANgA3ADIAOQA1ADoAMgA6AFMAeQBzAHQAZQBtACAAUwBjAG8AcABlAAAAABsAAAV7AAAAagD////7AAAAOgBkAG8AYwBrADoANAA6ADEAOgBNAGUAbQBvAHIAeQAgAEMAbwBuAHQAZQBuAHQAcwAgAC0AIABVADICAAAAngAAAKcAAAI+AAAAzfsAAABGAGQAbwBjAGsAOgAxADcAOgAxADoATQBlAG0AbwByAHkAIABDAG8AbgB0AGUAbgB0AHMAIAAtACAATQBFAE0ATwBSAFkAMQIAAAAAAAAAAAAAAj4AAADNAAAFfQAAAtoAAAAEAAAABAAAAAgAAAAI/AAAAAMAAAAAAAAAAQAAABQARQBkAGkAdAAgAE0AbwBkAGUAcwMAAAAA/////wAAAAAAAAAAAAAAAgAAAAYAAAAOAE0AbwBkAHUAbABlAHMBAAAAAP////8AAAAAAAAAAAAAACAAdgBhAHIAaQBhAG4AdABfAHMAZQBsAGUAYwB0AG8AcgAAAAAA/////wAAAAAAAAAAAAAAHABiAG8AYQByAGQAXwBzAGUAbABlAGMAdABvAHIAAAAAAP////8AAAAAAAAAAAAAABgAVgBpAGUAdwAgAFQAbwBvAGwAYgBhAHIBAAABjf////8AAAAAAAAAAAAAABgARQBkAGkAdAAgAFQAbwBvAGwAYgBhAHIBAAACZv////8AAAAAAAAAAAAAABwARABlAHMAaQBnAG4AIABUAG8AbwBsAGIAYQByAQAAA77/////AAAAAAAAAAAAAAADAAAAAwAAABIAQQBuAGkAbQBhAHQAaQBvAG4BAAAAAP////8AAAAAAAAAAAAAABQAcwB0AGEAdAB1AHMAXwBiAGEAcgEAAAD+/////wAAAAAAAAAAAAAAEABDAG8AbwByAGQAQgBvAHgBAAAEd/////8AAAAAAAAAAA=="/>
+  <editor gridmode="2" xcursor="0" metric="0" snap="254000" flipped="0" gridmajor="2540000" gridminor="254000" snaprange="127000" zoom="-1" scale="103" orgmode="0" snapidx="2">
+   <centre x="-591845" y="937205"/>
+   <origin x="0" y="0"/>
+   <world y2="8890000" x1="-12700000" x2="12700000" y1="-8890000"/>
+  </editor>
+ </MODULE>
+ <MODULE name="VSMEDIT">
+  <EDITOR/>
+ </MODULE>
+ <MODULE name="ARES">
+  <editor gridmode="2" xcursor="0" metric="0" snap="0" flipped="0" gridmajor="0" gridminor="0" snaprange="0" zoom="10" scale="10" orgmode="0" snapidx="3">
+   <centre x="0" y="0"/>
+   <origin x="0" y="0"/>
+   <world y2="12700000" x1="-15240000" x2="15240000" y1="-12700000"/>
+  </editor>
+ </MODULE>
+ <MODULE name="VSMDEBUG">
+  <PWI>
+   <POPUP iid="-1" h="30" x="10" flags="00000082" y="21" w="100" pid="0">
+    <PROPERTIES>
+     <ITEM name="Message Column Width">580</ITEM>
+     <ITEM name="ShowGrid">No</ITEM>
+     <ITEM name="Source Column Width">100</ITEM>
+     <ITEM name="Time Column Width">120</ITEM>
+     <ITEM name="Version">100</ITEM>
+    </PROPERTIES>
+   </POPUP>
+   <POPUP iid="-1" h="30" x="30" flags="000000b2" y="41" w="100" pid="1">
+    <PROPERTIES>
+     <ITEM name="Address Column Width">100</ITEM>
+     <ITEM name="AutoResize">No</ITEM>
+     <ITEM name="Gridlines">Yes</ITEM>
+     <ITEM name="Name Column Width">100</ITEM>
+     <ITEM name="Previous Value Column Width">100</ITEM>
+     <ITEM name="ShowAddresses">Yes</ITEM>
+     <ITEM name="ShowPreviousValues">Yes</ITEM>
+     <ITEM name="ShowTypes">Yes</ITEM>
+     <ITEM name="ShowWatchPoint">Yes</ITEM>
+     <ITEM name="TriggerMode">0</ITEM>
+     <ITEM name="Type Column Width">100</ITEM>
+     <ITEM name="Value Column Width">100</ITEM>
+     <ITEM name="Version">100</ITEM>
+     <ITEM name="Watch Expression Column Width">100</ITEM>
+     <ITEM name="nItems">0</ITEM>
+    </PROPERTIES>
+   </POPUP>
+   <POPUP iid="-1" h="200" x="50" flags="000000a2" y="61" w="800" pid="2">
+    <PROPERTIES/>
+   </POPUP>
+   <POPUP iid="4" h="30" x="0" flags="0000000a" y="0" w="100" pid="1">
+    <PROPERTIES>
+     <ITEM name="DataType">2</ITEM>
+     <ITEM name="DispChars">Yes</ITEM>
+     <ITEM name="DispFormat">2</ITEM>
+     <ITEM name="ShowChanges">Yes</ITEM>
+     <ITEM name="ShowToolTips">Yes</ITEM>
+     <ITEM name="TopLineAddress">00000000</ITEM>
+    </PROPERTIES>
+   </POPUP>
+   <POPUP iid="17" h="30" x="0" flags="0000000a" y="0" w="100" pid="1">
+    <PROPERTIES>
+     <ITEM name="DataType">2</ITEM>
+     <ITEM name="DispChars">Yes</ITEM>
+     <ITEM name="DispFormat">2</ITEM>
+     <ITEM name="ShowChanges">Yes</ITEM>
+     <ITEM name="ShowToolTips">Yes</ITEM>
+     <ITEM name="TopLineAddress">00000000</ITEM>
+    </PROPERTIES>
+   </POPUP>
+  </PWI>
+ </MODULE>
+</WORKSPACE>
